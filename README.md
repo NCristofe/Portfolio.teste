@@ -13,7 +13,7 @@ HTML5
 
 CSS3
 
-Google Fonts (se você usou)
+Google Fonts 
 
 🚀 Funcionalidades
 
@@ -22,15 +22,5 @@ Layout fiel ao design do Figma
 Seções comuns de portfólio:
 
 Cabeçalho / Navegação
-
-Hero / Apresentação
-
-Sobre mim
-
-Projetos
-
-Contato
-
-Totalmente responsivo (se for o caso)
 
 Estrutura simples e limpa para fácil manutenção
